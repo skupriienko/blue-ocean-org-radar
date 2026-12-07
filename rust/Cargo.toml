@@ -1,0 +1,17 @@
+[package]
+name = "blue_ocean_core"
+version = "1.0.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Pure Safe Rust core for Blue-Ocean ERRC canvas analysis, Shoshin <2% outlier isolation, and Luhmann autopoiesis topic coupling."
+
+[lib]
+name = "blue_ocean_core"
+path = "src/lib.rs"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "blue-ocean-worker"
+path = "src/main.rs"
+
+[dependencies]
