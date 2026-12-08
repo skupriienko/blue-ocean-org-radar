@@ -1,4 +1,4 @@
-"""Offline and online HMAC-SHA256 commercial license verification for blue-ocean-org-radar."""
+"""Offline and online HMAC-SHA256 commercial license verification for oceanradar."""
 from __future__ import annotations
 
 import hashlib
@@ -6,7 +6,7 @@ import hmac
 import os
 from typing import Any
 
-DEFAULT_HMAC_SECRET = "blue-ocean-org-radar-community-demo-secret"
+DEFAULT_HMAC_SECRET = "oceanradar-community-demo-secret"
 
 
 def issue_offline_token(org: str, tier: str = "team", secret: str | None = None) -> str:

@@ -1,4 +1,4 @@
-"""Command-line interface for blue-ocean-org-radar (9 subcommands)."""
+"""Command-line interface for oceanradar (9 subcommands)."""
 from __future__ import annotations
 
 import argparse
@@ -31,7 +31,7 @@ def _emit(data: Any, *, as_json: bool = True) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        prog="blue-ocean-org-radar",
+        prog="oceanradar",
         description="Blue-Ocean ERRC Strategy Canvas, Shoshin under-2-percent outlier isolator, and Luhmann autopoiesis radar.",
     )
     sub = parser.add_subparsers(dest="command", required=True)

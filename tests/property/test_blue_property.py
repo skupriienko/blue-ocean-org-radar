@@ -1,10 +1,10 @@
-"""Hypothesis property tests for blue-ocean-org-radar."""
+"""Hypothesis property tests for oceanradar."""
 from __future__ import annotations
 
 from hypothesis import given
 from hypothesis import strategies as st
 
-from blue_ocean_org_radar import (
+from oceanradar import (
     analyze_errc_canvas,
     scan_shoshin_outliers,
     score_luhmann_autopoiesis,

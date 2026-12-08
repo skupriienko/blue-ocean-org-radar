@@ -1,7 +1,7 @@
-"""Deterministic mutation tests for blue-ocean-org-radar."""
+"""Deterministic mutation tests for oceanradar."""
 from __future__ import annotations
 
-from blue_ocean_org_radar import (
+from oceanradar import (
     analyze_errc_canvas,
     scan_shoshin_outliers,
     score_luhmann_autopoiesis,

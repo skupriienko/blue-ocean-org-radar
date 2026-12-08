@@ -1,4 +1,4 @@
-"""Pure-Python fallback parity engine for blue-ocean-org-radar."""
+"""Pure-Python fallback parity engine for oceanradar."""
 from __future__ import annotations
 
 import math

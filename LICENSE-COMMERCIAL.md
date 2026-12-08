@@ -1,6 +1,6 @@
 # Commercial License & Community Grant (`LICENSE-COMMERCIAL.md`)
 
-**Copyright (c) 2026 Serhii Kupriienko (`blue-ocean-org-radar`). All rights reserved.**
+**Copyright (c) 2026 Serhii Kupriienko (`oceanradar`). All rights reserved.**
 
 This repository operates under an **Open-Core Dual-Contour Model** combining an open-source core (**`Apache-2.0`**, [`LICENSE`](LICENSE)) with a commercial **Common Paper Software License Agreement (Version 1.0)** Cover Page (`$99.00/mo` Team/Org tier).
 
@@ -9,7 +9,7 @@ This repository operates under an **Open-Core Dual-Contour Model** combining an 
 ## 1. Permanently Open-Source Core (`Apache-2.0`)
 
 The following core components remain permanently free and open-source under the **Apache License, Version 2.0** ([`LICENSE`](LICENSE)):
-- Local CLI commands (`blue-ocean-org-radar errc`, `shoshin`, `luhmann`, `radar`, `scan-signals`, `diff-canvas`, `verify-license`, `benchmark`)
+- Local CLI commands (`oceanradar errc`, `shoshin`, `luhmann`, `radar`, `scan-signals`, `diff-canvas`, `verify-license`, `benchmark`)
 - Pure Safe Rust core (`rust/src/lib.rs`, `blue-ocean-worker`) and Python fallback parity engines
 
 ---

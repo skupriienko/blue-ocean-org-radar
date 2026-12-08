@@ -1,9 +1,9 @@
-"""Unit and Rust/Python parity tests for blue-ocean-org-radar."""
+"""Unit and Rust/Python parity tests for oceanradar."""
 from __future__ import annotations
 
 import pytest
 
-from blue_ocean_org_radar import (
+from oceanradar import (
     analyze_errc_canvas,
     issue_offline_token,
     scan_shoshin_outliers,

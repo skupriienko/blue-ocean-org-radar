@@ -1,15 +1,15 @@
-"""Fuzz tests for blue-ocean-org-radar."""
+"""Fuzz tests for oceanradar."""
 from __future__ import annotations
 
 import io
 import json
 
-from blue_ocean_org_radar import (
+from oceanradar import (
     analyze_errc_canvas,
     scan_shoshin_outliers,
     score_luhmann_autopoiesis,
 )
-from blue_ocean_org_radar.mcp_server import (
+from oceanradar.mcp_server import (
     MAX_STDIN_LINE_BYTES,
     handle_rpc_request,
     run_stdio_server,

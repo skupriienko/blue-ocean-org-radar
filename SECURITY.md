@@ -2,11 +2,11 @@
 
 ## Reporting a Vulnerability
 
-We take the security of `blue-ocean-org-radar` seriously. If you discover a security vulnerability, please **do not** open a public GitHub issue.
+We take the security of `oceanradar` seriously. If you discover a security vulnerability, please **do not** open a public GitHub issue.
 
 Instead, please report it privately via **GitHub Security Advisories**:
 
-- Report URL: `https://github.com/skupriienko/blue-ocean-org-radar/security/advisories/new`
+- Report URL: `https://github.com/skupriienko/oceanradar/security/advisories/new`
 
 Please include:
 - A clear description of the vulnerability and its potential impact.

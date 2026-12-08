@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "blue-ocean-org-radar"
-version = "1.0.0"
-description = "Zero-dependency Blue-Ocean ERRC Strategy Canvas analyzer, Shoshin <2% high-severity negative outlier isolator, and Luhmann autopoiesis topic-coupling & daily signal distiller with Pure Safe Rust core, CLI, and MCP server."
+name = "oceanradar"
+version = "1.0.1"
+description = "Spot <2% high-severity churn outliers and Red-Ocean feature crowding before aggregate metrics hide them—ERRC canvas, Shoshin scanner, and Luhmann signal radar."
 readme = "README.md"
 authors = [
     { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -40,14 +40,16 @@ dev = [
 ]
 
 [project.scripts]
-blue-ocean-org-radar = "blue_ocean_org_radar.cli:main"
-blue-ocean-org-radar-mcp = "blue_ocean_org_radar.mcp_server:main"
+oceanradar = "oceanradar.cli:main"
+oceanradar-mcp = "oceanradar.mcp_server:main"
+blue-ocean-org-radar = "oceanradar.cli:main"
+blue-ocean-org-radar-mcp = "oceanradar.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-blue_ocean_org_radar = ["py.typed"]
+oceanradar = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
@@ -67,6 +69,6 @@ ignore_missing_imports = true
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/blue-ocean-org-radar"
+Repository = "https://github.com/skupriienko/oceanradar"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/blue-ocean-org-radar/issues"
+Issues = "https://github.com/skupriienko/oceanradar/issues"

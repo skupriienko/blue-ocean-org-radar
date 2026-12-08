@@ -1,4 +1,4 @@
-"""Public high-level API for blue-ocean-org-radar."""
+"""Public high-level API for oceanradar."""
 from __future__ import annotations
 
 from collections.abc import Mapping, Sequence

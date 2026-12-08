@@ -1,4 +1,4 @@
-"""Integration tests for blue-ocean-org-radar CLI and MCP server."""
+"""Integration tests for oceanradar CLI and MCP server."""
 from __future__ import annotations
 
 import json
@@ -6,8 +6,8 @@ from pathlib import Path
 
 import pytest
 
-from blue_ocean_org_radar.cli import main as cli_main
-from blue_ocean_org_radar.mcp_server import PROTOCOL_VERSION, TOOLS, handle_rpc_request
+from oceanradar.cli import main as cli_main
+from oceanradar.mcp_server import PROTOCOL_VERSION, TOOLS, handle_rpc_request
 
 
 def test_cli_all_subcommands(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
